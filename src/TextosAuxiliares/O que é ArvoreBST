@@ -1,0 +1,7 @@
+Uma Árvore BST (Árvore Binária de Busca) é uma estrutura de dados que é baseada em nós onde cada elemento tem no máximo dois filhos
+(filho esquerdo e filho direito)
+
+Principal regra:
+    Subárvore esquerda: Terá valores menores que o valor do nó pai.
+    Subárvore direita: Terá valores maiores que o valor do nó pai.
+    Essas duas subarvores, tmb são árvores BST.

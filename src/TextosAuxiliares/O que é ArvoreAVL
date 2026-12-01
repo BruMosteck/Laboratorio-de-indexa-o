@@ -1,0 +1,24 @@
+Uma árvore AVL é uma arvore binária de busca auto-balanceada na qual a diferença de altura entre a subarvore esquerda e a
+subarvore direita de qualquer nó é, no máximo 1
+
+Principais caracteristicas:
+    Fator de Balanceamento: Para cada nó, é calculada a diferença entre a altura da subárvore esquerda e a da direita:
+        FB = altura (esquerda) - altura (direita)
+
+    Valores permitidos:
+        o fator de balanceamento de qualquer nó em uma árvore AVL deve ser sempre -1, 0 ou +1
+
+    Auto-balanceamento:
+        Sempre que uma inserção ou remoção viola essa regra, a árvore fará rotações
+
+Estrutura:
+    class No {
+        int chave;
+        int altura;
+        No esquerda, direita;
+
+        No(int d) {
+            chave = d;
+            altura = 1; // Novo nó é inicialmente inserido como folha
+        }
+    }

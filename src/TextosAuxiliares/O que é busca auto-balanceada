@@ -1,0 +1,33 @@
+Se colocarmos os num 10, 20, 30, 40, 50 em uma arvore binária de busca tradicional, ela não vai parecer uma arvore, mas sim vai ficar estranha:
+Ficara +/- assim:
+10
+  \
+   20
+     \
+      30
+        \
+         40
+           \
+            50
+E isso não é arvore, é uma lista, pq se buscarmos o num 50, precisará passar por tds os nós, transformando o que era para ser de
+rápido desempenho em uma linearidade desnecessária
+
+Uma arvore auto-balanceada verifica o próprio formato, não deixando isso acontecer. No momento em que tentamos inserir o 30,
+ela percebe que o lado direito ficou pesado demais e se reorganiza sozinha através da rotação:
+
+inserir o 30:                                    rotação:
+
+       10                                          20
+         \                                       /    \
+          20                                    10     30
+            \
+             30
+
+Se colocarmos o 40 e o 50, ela vai continuar se ajustando para ficar distribuída de forma justa tentando manter o lado esquerdo
+e direito similares:
+
+         30
+       /    \
+     20      40
+    /          \
+  10            50
