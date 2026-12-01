@@ -1,6 +1,7 @@
 # Laboratório de Indexação
 
-Bruno Simcka Mosteck - RA 43748
+Bruno Simcka Mosteck
+Professor: Bruno de Abreu Iizuka Moritani
 
 Laboratorio de indexacao com Tabela Hash, BST e AVL, usando os dados do professor.
 
